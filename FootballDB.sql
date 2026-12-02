@@ -1,4 +1,5 @@
 -- Run once in a new disposable Oracle schema.
+WHENEVER SQLERROR EXIT SQL.SQLCODE ROLLBACK
 CREATE TYPE size_varray AS VARRAY(10) OF VARCHAR2(50);
 /
 CREATE TYPE color_varray AS VARRAY(10) OF VARCHAR2(50);
@@ -81,7 +82,6 @@ CREATE SEQUENCE supplier_seq START WITH 1 INCREMENT BY 1;
 CREATE SEQUENCE product_seq START WITH 1 INCREMENT BY 1;
 CREATE SEQUENCE order_seq START WITH 101 INCREMENT BY 1;
 CREATE SEQUENCE orderitem_seq START WITH 1 INCREMENT BY 1;
-/
 
 -- ===============================================================
 -- 4. Create object tables
@@ -182,19 +182,19 @@ END;
 -- ===============================================================
 
 -- Users
-INSERT INTO users VALUES(customer_t(user_seq.NEXTVAL,'Demo User 01','user01@example.invalid','202-555-0101','Yangon',100,'Gold'));
-INSERT INTO users VALUES(customer_t(user_seq.NEXTVAL,'Demo User 02','user02@example.invalid','202-555-0102','Mandalay',50,'Silver'));
-INSERT INTO users VALUES(customer_t(user_seq.NEXTVAL,'Demo User 03','user03@example.invalid','202-555-0103','Yangon',80,'Gold'));
-INSERT INTO users VALUES(customer_t(user_seq.NEXTVAL,'Demo User 04','user04@example.invalid','202-555-0104','Yangon',70,'Silver'));
-INSERT INTO users VALUES(customer_t(user_seq.NEXTVAL,'Demo User 05','user05@example.invalid','202-555-0105','Yangon',60,'Bronze'));
-INSERT INTO users VALUES(customer_t(user_seq.NEXTVAL,'Demo User 06','user06@example.invalid','202-555-0106','Yangon',200,'Platinum'));
-INSERT INTO users VALUES(customer_t(user_seq.NEXTVAL,'Demo User 07','user07@example.invalid','202-555-0107','Yangon',250,'Platinum'));
-INSERT INTO users VALUES(customer_t(user_seq.NEXTVAL,'Demo User 08','user08@example.invalid','202-555-0108','Yangon',180,'Gold'));
-INSERT INTO users VALUES(customer_t(user_seq.NEXTVAL,'Demo User 09','user09@example.invalid','202-555-0109','Yangon',120,'Gold'));
+INSERT INTO users VALUES(customer_t(user_seq.NEXTVAL,'Demo User 01','user01@example.invalid','202-555-0101','Demo Region',100,'Gold'));
+INSERT INTO users VALUES(customer_t(user_seq.NEXTVAL,'Demo User 02','user02@example.invalid','202-555-0102','Demo Region',50,'Silver'));
+INSERT INTO users VALUES(customer_t(user_seq.NEXTVAL,'Demo User 03','user03@example.invalid','202-555-0103','Demo Region',80,'Gold'));
+INSERT INTO users VALUES(customer_t(user_seq.NEXTVAL,'Demo User 04','user04@example.invalid','202-555-0104','Demo Region',70,'Silver'));
+INSERT INTO users VALUES(customer_t(user_seq.NEXTVAL,'Demo User 05','user05@example.invalid','202-555-0105','Demo Region',60,'Bronze'));
+INSERT INTO users VALUES(customer_t(user_seq.NEXTVAL,'Demo User 06','user06@example.invalid','202-555-0106','Demo Region',200,'Platinum'));
+INSERT INTO users VALUES(customer_t(user_seq.NEXTVAL,'Demo User 07','user07@example.invalid','202-555-0107','Demo Region',250,'Platinum'));
+INSERT INTO users VALUES(customer_t(user_seq.NEXTVAL,'Demo User 08','user08@example.invalid','202-555-0108','Demo Region',180,'Gold'));
+INSERT INTO users VALUES(customer_t(user_seq.NEXTVAL,'Demo User 09','user09@example.invalid','202-555-0109','Demo Region',120,'Gold'));
 
-INSERT INTO users VALUES(staff_t(user_seq.NEXTVAL,'Demo User 10','user10@example.invalid','202-555-0110','Yangon','STAFF',1200));
-INSERT INTO users VALUES(staff_t(user_seq.NEXTVAL,'Demo User 11','user11@example.invalid','202-555-0111','Yangon','STAFF',1100));
-INSERT INTO users VALUES(staff_t(user_seq.NEXTVAL,'Demo User 12','user12@example.invalid','202-555-0112','Yangon','STAFF',1000));
+INSERT INTO users VALUES(staff_t(user_seq.NEXTVAL,'Demo User 10','user10@example.invalid','202-555-0110','Demo Region','STAFF',1200));
+INSERT INTO users VALUES(staff_t(user_seq.NEXTVAL,'Demo User 11','user11@example.invalid','202-555-0111','Demo Region','STAFF',1100));
+INSERT INTO users VALUES(staff_t(user_seq.NEXTVAL,'Demo User 12','user12@example.invalid','202-555-0112','Demo Region','STAFF',1000));
 
 -- Suppliers
 INSERT INTO suppliers VALUES(supplier_t(supplier_seq.NEXTVAL,'Demo Supplier 1','supplier1@example.invalid'));
