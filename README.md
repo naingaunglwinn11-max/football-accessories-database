@@ -24,3 +24,7 @@ Both versions use fictional fixture identities. Email addresses use the reserved
 ![Architecture and verification diagram](docs/architecture.png)
 
 [Read the implementation and verification notes](docs/technical-notes.md).
+
+## Coursework and portfolio edition
+
+The original coursework compares the same retail domain across Oracle and MongoDB. I defined the entities, wrote the schema and fixture scripts, and investigated which data to reference or embed. The public technical walkthrough includes example MongoDB verification output and the Oracle object-model rationale. The archived report contains historical screenshots and fixture displays that remain private.
