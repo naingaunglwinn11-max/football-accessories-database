@@ -18,3 +18,9 @@ MongoDB Community 8.0.17 and mongosh 2.5.9 loaded the script into an empty loopb
 Oracle verification is pending. The official ARM64 Oracle Free image was still unavailable after the bounded download retry. Schema creation, triggers, functions and procedures were reviewed statically.
 
 Both versions use fictional fixture identities. Email addresses use the reserved `example.invalid` domain and phone numbers use the fictional 555-01xx range. The initial historical Oracle seed file used two city-level labels attached only to synthetic users. The current script uses a generic location and order IDs in its fixture comments.
+
+## Technical walkthrough
+
+![Architecture and verification diagram](docs/architecture.png)
+
+[Read the implementation and verification notes](docs/technical-notes.md).
