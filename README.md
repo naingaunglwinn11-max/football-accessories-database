@@ -27,4 +27,6 @@ Both versions use fictional fixture identities. Email addresses use the reserved
 
 ## Coursework and portfolio edition
 
-The original coursework compares the same retail domain across Oracle and MongoDB. I defined the entities, wrote the schema and fixture scripts, and investigated which data to reference or embed. The public technical walkthrough includes example MongoDB verification output and the Oracle object-model rationale. The archived report contains historical screenshots and fixture displays that remain private.
+The original coursework compares the same retail domain across Oracle and MongoDB. I defined the entities, wrote the schema and fixture scripts, and investigated which data to reference or embed. The public technical walkthrough includes example MongoDB verification output and the Oracle object-model rationale. Historical screenshots and fixture displays from the archived report remain private.
+
+The [selected original coursework pages](docs/academic-report-excerpts.pdf) explain the retail scenario and the migration from Oracle object relations to MongoDB documents. They are design evidence. The runtime verification scope is recorded above.
