@@ -234,27 +234,27 @@ INSERT INTO orders VALUES(order_t(order_seq.NEXTVAL,(SELECT REF(u) FROM users u 
 INSERT INTO orders VALUES(order_t(order_seq.NEXTVAL,(SELECT REF(u) FROM users u WHERE u.name='Demo User 05'),SYSTIMESTAMP,'Completed',NULL));
 
 -- OrderItems
--- Order 101 (Mg Mg)
+-- Order 101
 INSERT INTO orderitem VALUES(order_item_t(orderitem_seq.NEXTVAL,101,(SELECT REF(p) FROM products p WHERE p.name='Predator Boots'),2,180,0));
 INSERT INTO orderitem VALUES(order_item_t(orderitem_seq.NEXTVAL,101,(SELECT REF(p) FROM products p WHERE p.name='Home Jersey'),1,80,0.1));
 
--- Order 102 (Ko Ko)
+-- Order 102
 INSERT INTO orderitem VALUES(order_item_t(orderitem_seq.NEXTVAL,102,(SELECT REF(p) FROM products p WHERE p.name='Goalkeeper Gloves'),1,55,0));
 INSERT INTO orderitem VALUES(order_item_t(orderitem_seq.NEXTVAL,102,(SELECT REF(p) FROM products p WHERE p.name='FIFA Pro Ball'),1,120,0.05));
 
--- Order 103 (Aung Aung)
+-- Order 103
 INSERT INTO orderitem VALUES(order_item_t(orderitem_seq.NEXTVAL,103,(SELECT REF(p) FROM products p WHERE p.name='Training Cones (20 pcs)'),3,25,0));
 INSERT INTO orderitem VALUES(order_item_t(orderitem_seq.NEXTVAL,103,(SELECT REF(p) FROM products p WHERE p.name='Shin Guards'),2,35,0.05));
 
--- Order 104 (Hla Hla)
+-- Order 104
 INSERT INTO orderitem VALUES(order_item_t(orderitem_seq.NEXTVAL,104,(SELECT REF(p) FROM products p WHERE p.name='Agility Ladder'),1,40,0));
 
--- Order 105 (Aung Aung)
+-- Order 105
 INSERT INTO orderitem VALUES(order_item_t(orderitem_seq.NEXTVAL,105,(SELECT REF(p) FROM products p WHERE p.name='Training Shorts'),1,45,0));
 INSERT INTO orderitem VALUES(order_item_t(orderitem_seq.NEXTVAL,105,(SELECT REF(p) FROM products p WHERE p.name='Women Fit Jersey'),2,70,0));
 INSERT INTO orderitem VALUES(order_item_t(orderitem_seq.NEXTVAL,105,(SELECT REF(p) FROM products p WHERE p.name='Whistle'),2,10,0));
 
--- Order 106 (Mya Mya)
+-- Order 106
 INSERT INTO orderitem VALUES(order_item_t(orderitem_seq.NEXTVAL,106,(SELECT REF(p) FROM products p WHERE p.name='Training Cones (20 pcs)'),2,25,0));
 
 -- Inventory (10 products)

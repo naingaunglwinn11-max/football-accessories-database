@@ -4,8 +4,8 @@ A University of Sunderland Advanced Data Technologies project that models users,
 
 | File | Contents |
 | --- | --- |
-| [FootballDB.sql](FootballDB.sql) | Oracle object types, inheritance, VARRAYs, object references between orders and order items, constraints, sequences, PL/SQL triggers and routines, synthetic fixtures and reporting queries |
-| [FootballDB.js](FootballDB.js) | MongoDB collections, indexes, embedded order data and aggregation examples |
+| [FootballDB.sql](FootballDB.sql) | Oracle object types, inheritance, VARRAYs, object references between orders and order items, constraints, sequences, PL/SQL triggers and routines, and synthetic fixtures |
+| [FootballDB.js](FootballDB.js) | MongoDB collections, indexes, embedded order items and indexes |
 
 ## Setup
 
@@ -13,4 +13,8 @@ Use a new disposable Oracle schema with privileges to create types, tables, sequ
 
 ## Verification
 
-Three local source copies contained identical Oracle and MongoDB scripts. The MongoDB script passed `node --check FootballDB.js`. JavaScript syntax checking does not establish MongoDB operator behavior or query results. Oracle and MongoDB server execution was unavailable during this review. Schema creation, trigger enforcement and query outputs remain runtime checks.
+MongoDB Community 8.0.17 and mongosh 2.5.9 loaded the script into an empty loopback-only database. It produced 12 users, 5 suppliers, 10 products, 6 orders and 10 inventory records. Nine indexes were present across the five collections, including MongoDB's automatic primary indexes. JavaScript syntax also passed `node --check`.
+
+Oracle verification is pending. The official ARM64 Oracle Free image was still unavailable after the bounded download retry. Schema creation, triggers, functions and procedures were reviewed statically.
+
+Both versions use fictional fixture identities. Email addresses use the reserved `example.invalid` domain and phone numbers use the fictional 555-01xx range. The initial historical Oracle seed file used two city-level labels attached only to synthetic users. The current script uses a generic location and order IDs in its fixture comments.
